@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Latihan HTML - Gambar dan Link</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        .container {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        img {
+            margin: 10px;
+        }
+
+        .left {
+            float: left;
+        }
+
+        .clear {
+            clear: both;
+        }
+
+        a {
+            color: blue;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Contoh Tag Gambar dan Link</h1>
+
+    <!-- Gambar -->
+    <img src="infor.jpg" width="150" class="left">
+    <p>
+        Perkenalkan, nama saya <b>Risma Ernanda</b>. Ini adalah homepage pertama saya,
+        karena saya baru belajar tentang cara membuat homepage.
+        Homepage ini masih dalam tahap pengembangan, oleh karena itu tampilannya
+        masih <i>sederhana</i>.
+    </p>
+
+    <div class="clear"></div>
+
+    <hr>
+
+    <!-- Link Teks -->
+    <h2>Contoh Link Teks</h2>
+    <p>
+        Klik untuk menuju:
+        <a href="hal2.html">Halaman Selanjutnya</a>
+    </p>
+
+    <p>
+        Atau langsung ke bagian bawah:
+        <a href="#bawah">Ke Bawah</a>
+    </p>
+
+    <hr>
+
+    <!-- Link Gambar -->
+    <h2>Contoh Link Gambar</h2>
+    <a href="https://elearning.uad.ac.id" target="_blank">
+        <img src="infor.jpg" width="200">
+    </a>
+    <p>Klik gambar untuk menuju website e-learning</p>
+
+    <hr>
+
+    <!-- Link Email -->
+    <h2>Contoh Link Email</h2>
+    <p>
+        Hubungi saya:
+        <a href="rismaernanda55@gmail.com">Email Saya</a>
+    </p>
+
+    <hr>
+
+    <!-- Bagian bawah -->
+    <h2 id="bawah">Bagian Bawah</h2>
+    <p>Ini adalah bagian bawah halaman.</p>
+
+</div>
+
+</body>
+</html>
